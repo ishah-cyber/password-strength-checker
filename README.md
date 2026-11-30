@@ -1,6 +1,8 @@
 # Password Strength Checker
 
-A simple Python program that checks how strong a password is. It is my first project, built while learning Python and cybersecurity basics.
+**Live demo:** [Try it here](https://ishah-cyber.github.io/password-strength-checker/)
+
+A simple password strength checker, built in Python (terminal) and as a web page (HTML, CSS and JavaScript). It is my first project, built while learning Python and cybersecurity basics.
 
 ## Features
 - Checks the password against 5 rules:
@@ -9,16 +11,22 @@ A simple Python program that checks how strong a password is. It is my first pro
   - Contains an uppercase letter
   - Contains a lowercase letter
   - Contains a special character (`! @ # $ % ^ & * ( ) _ + { } : " < > ?`)
-- Gives a clear message telling the user what is missing (Weak, Medium or Strong)
-- Runs in a loop so many passwords can be checked, and type `exit` to quit
-- Hides the password while typing using `getpass`
+- Python version: gives a clear message telling the user what is missing (Weak, Medium or Strong)
+- Python version: runs in a loop so many passwords can be checked, and type `exit` to quit
+- Python version: hides the password while typing using `getpass`
+- Web version: shows a colour strength bar (red, orange, green) that updates as you type
 
 ## Technologies Used
-- Python 3
-- `re` module (regular expressions)
-- `getpass` module
+- Python 3 (`re` and `getpass` modules)
+- HTML, CSS and JavaScript
+- GitHub Pages for hosting the live demo
 
 ## How to Run
+
+### Web version
+Open the live demo: [https://ishah-cyber.github.io/password-strength-checker/](https://ishah-cyber.github.io/password-strength-checker/)
+
+### Python version
 1. Install Python from [python.org](https://www.python.org/downloads/)
 2. Download `password_checker.py`
 3. Open a terminal in the file's folder and run:
@@ -49,13 +57,15 @@ strong: your password is secure!
 - Using `any()` and regular expressions to check text
 - Why strong passwords need length and a mix of character types
 - Basic input handling with `getpass`
+- Building a simple web page with HTML, CSS and JavaScript and hosting it on GitHub Pages
 
 ## Future Improvements
 - Check against a list of common passwords
 - Detect patterns like `1234` or `qwerty`
-- Build a web version with HTML, CSS and JavaScript
+- Add a show/hide password button to the web version
 - Add a password generator
 
 ## Author
 Made by Iqra,
+<br>
 BSc IT student.
