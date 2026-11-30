@@ -57,4 +57,5 @@ strong: your password is secure!
 - Add a password generator
 
 ## Author
-Made by Iqra, BSc IT student.
+Made by Iqra,
+BSc IT student.
